@@ -3,7 +3,7 @@
 Este projeto é um **exercício de JavaScript** focado na parte **READ** do CRUD.  
 Ele permite **ler e exibir dados de pessoas** em uma tabela HTML, usando renderização dinâmica.
 
-Demo:
+Demo: https://note-salaf.github.io/crud-read-js/
 
 ---
 
@@ -45,3 +45,4 @@ Este projeto é somente para leitura (READ), não inclui adicionar, editar ou re
 
 
 Serve como base para evoluir futuramente para CRUD completo.
+
