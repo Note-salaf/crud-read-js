@@ -3,6 +3,8 @@
 Este projeto é um **exercício de JavaScript** focado na parte **READ** do CRUD.  
 Ele permite **ler e exibir dados de pessoas** em uma tabela HTML, usando renderização dinâmica.
 
+Demo:
+
 ---
 
 ## 💻 Funcionalidades
@@ -31,14 +33,15 @@ Ele permite **ler e exibir dados de pessoas** em uma tabela HTML, usando renderi
 ---
 
 ## 📂 Estrutura do projeto
-
+```
 /crud-read-js
 ├── index.html
 ├── script.js
 └── style.css
-
+```
 📌 Observações
 
 Este projeto é somente para leitura (READ), não inclui adicionar, editar ou remover registros.
+
 
 Serve como base para evoluir futuramente para CRUD completo.
