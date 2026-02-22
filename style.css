@@ -1,0 +1,65 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Centralizar conteúdo */
+body {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    background-color: #f4f6f8;
+}
+
+/* Container opcional */
+.container {
+    width: 600px;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Cabeçalho */
+thead {
+    background-color: #2c3e50;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    font-weight: bold;
+}
+
+/* Linhas */
+tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Última linha sem borda */
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+/* Mensagem lista vazia */
+.mensagem {
+    margin-top: 15px;
+    text-align: center;
+    color: #777;
+}
